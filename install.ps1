@@ -36,3 +36,9 @@ if ($shaAsset) {
 Write-Host "Ejecutando instalador silencioso..." -ForegroundColor White
 Start-Process -FilePath $tmpExe -ArgumentList "/S" -Wait
 Write-Host "Listo. VANTS PC $($release.tag_name) instalado correctamente." -ForegroundColor Green
+
+$appExe = Join-Path $env:LOCALAPPDATA "Programs\VANTS\VANTS.exe"
+if (Test-Path $appExe) {
+  Write-Host "Abriendo VANTS PC..." -ForegroundColor Cyan
+  Start-Process -FilePath $appExe
+}
