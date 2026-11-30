@@ -1,24 +1,35 @@
-# VANTS PC — Descargas Oficiales (Windows)
+# VANTS PC — Official Windows Releases
 
-Repositorio público de distribución de instaladores oficiales (`VANTS-Setup-*.exe`), feed de auto-actualización Electron (`latest.yml`), checksums `SHA256SUMS.txt` y manifiestos **WinGet** de la app de escritorio **VANTS** ([VANTS GAMES](https://vants.cc)).
+Official public distribution repository for **VANTS** desktop installers (`VANTS-Setup-*.exe`), Electron auto-update metadata (`latest.yml`), `SHA256SUMS.txt` checksums, and **Windows Package Manager (WinGet)** manifests by [VANTS GAMES](https://vants.cc).
 
-> El código fuente de la aplicación permanece en el repositorio privado de la organización; aquí solo se publican los instaladores compilados y verificados por SHA-256.
+> Source code is maintained in a private repository under the `VANTSGAMES` organization. This public repository distributes only verified compiled Windows installers and checksums.
 
 ---
 
-## Instalación rápida en Windows (PowerShell)
+## Quick Install (Windows PowerShell)
 
 ```powershell
-irm https://raw.githubusercontent.com/VANTSGAMES/Vants-Releases/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/feispla/Vants-Releases/main/install.ps1 | iex
 ```
 
-También puedes descargar **`VANTS-Setup-*.exe`** directamente desde [Releases](https://github.com/VANTSGAMES/Vants-Releases/releases/latest).
+Or download **`VANTS-Setup-*.exe`** (1-click NSIS installer) directly from [Releases](https://github.com/feispla/Vants-Releases/releases/latest).
 
----
+## WinGet (Windows Package Manager)
 
-## Ecosistema VANTS GAMES
+```powershell
+winget install VANTSGAMES.Banter
+```
 
-- **Web oficial:** https://vants.cc
-- **VANTS Clipper (descargas públicas):** https://github.com/VANTSGAMES/VANTS-Clipper-Releases
-- **Soporte e incidencias:** https://github.com/VANTSGAMES/Vants-Releases/issues
-- **Privacidad:** https://vants.cc/privacidad
+## Key Features
+
+- **1-Click Windows Installer (NSIS):** installs per-user (`%LOCALAPPDATA%\Programs\VANTS`) and launches automatically.
+- **Auto-Updates:** verified updates served from `latest.yml` in this repository.
+- **SHA-256 Verification:** every release includes `SHA256SUMS.txt` verified automatically by `install.ps1`.
+- **VANTS Ecosystem:** tournaments, community chat, clips, and VANTS PC Shield telemetry for competitive play.
+
+## Support, License & Privacy
+
+- **Publisher:** VANTS GAMES ([https://vants.cc](https://vants.cc))
+- **Support / Bug Reports:** [GitHub Issues](https://github.com/feispla/Vants-Releases/issues)
+- **Privacy Policy:** [https://vants.cc/privacidad](https://vants.cc/privacidad)
+- **License:** Proprietary
