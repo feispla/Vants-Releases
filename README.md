@@ -1,35 +1,41 @@
-# VANTS PC — Official Windows Releases
+# VANTS GAMES — Official Windows Releases (Launcher + Clipper)
 
-Official public distribution repository for **VANTS** desktop installers (`VANTS-Setup-*.exe`), Electron auto-update metadata (`latest.yml`), `SHA256SUMS.txt` checksums, and **Windows Package Manager (WinGet)** manifests by [VANTS GAMES](https://vants.cc).
+Unified official public distribution repository for the **VANTS GAMES** Windows desktop suite ([https://vants.cc](https://vants.cc)):
 
-> Source code is maintained in a private repository under the `VANTSGAMES` organization. This public repository distributes only verified compiled Windows installers and checksums.
+- **VANTS PC Launcher (`v*`):** official Electron desktop client (`VANTS-Setup-*.exe`, `latest.yml`, `SHA256SUMS.txt`).
+- **VANTS Clipper (`clipper-v*`):** Instant Replay (F8), Medal Auto-Clipping, VALORANT beat-sync montage editor, SoundCloud audio mixing, and YouTube Shorts agent (`VANTS-Clipper-Setup-*.exe`, `CLIPPER-SHA256SUMS.txt`).
+
+> Source code for both applications is maintained privately under the `VANTSGAMES` organization (`Vants-desktop` and `VANTS-Clipper`). This public repository distributes only verified compiled Windows installers, checksums, and WinGet manifests.
 
 ---
 
-## Quick Install (Windows PowerShell)
+## Quick Install — Full Suite (Launcher + Clipper)
+
+Run in Windows PowerShell (installs both **VANTS Launcher** and **VANTS Clipper**, verifies SHA-256 checksums, and opens VANTS automatically):
 
 ```powershell
 irm https://raw.githubusercontent.com/feispla/Vants-Releases/main/install.ps1 | iex
 ```
 
-Or download **`VANTS-Setup-*.exe`** (1-click NSIS installer) directly from [Releases](https://github.com/feispla/Vants-Releases/releases/latest).
+Or download installers directly from [Releases](https://github.com/feispla/Vants-Releases/releases):
+- **VANTS Launcher:** latest `v*` release (`VANTS-Setup-*.exe`, 1-click NSIS installer)
+- **VANTS Clipper:** latest `clipper-v*` release (`VANTS-Clipper-Setup-*.exe`, Inno Setup installer)
 
 ## WinGet (Windows Package Manager)
 
 ```powershell
 winget install VANTSGAMES.Banter
+winget install VANTSGAMES.VANTSClipper
 ```
 
-## Key Features
-
-- **1-Click Windows Installer (NSIS):** installs per-user (`%LOCALAPPDATA%\Programs\VANTS`) and launches automatically.
-- **Auto-Updates:** verified updates served from `latest.yml` in this repository.
-- **SHA-256 Verification:** every release includes `SHA256SUMS.txt` verified automatically by `install.ps1`.
-- **VANTS Ecosystem:** tournaments, community chat, clips, and VANTS PC Shield telemetry for competitive play.
+Optional dependency for VANTS Clipper (FFmpeg for 9:16 export & montage rendering):
+```powershell
+winget install Gyan.FFmpeg
+```
 
 ## Support, License & Privacy
 
 - **Publisher:** VANTS GAMES ([https://vants.cc](https://vants.cc))
 - **Support / Bug Reports:** [GitHub Issues](https://github.com/feispla/Vants-Releases/issues)
 - **Privacy Policy:** [https://vants.cc/privacidad](https://vants.cc/privacidad)
-- **License:** Proprietary
+- **Licenses:** VANTS Launcher (Proprietary) · VANTS Clipper (MIT)
